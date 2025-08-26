@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacking Terminal</title>
+    <link rel="stylesheet" href="terminal.css">
+</head>
+<body>
+    <div class="terminal">
+        <div class="terminal-header">
+            <span class="circle red"></span>
+            <span class="circle yellow"></span>
+            <span class="circle green"></span>
+            <span class="terminal-title">root@hacker:~$</span>
+        </div>
+        <div class="terminal-body" id="terminal-body">
+            <!-- Output will appear here -->
+        </div>
+        <div class="terminal-input">
+            <span class="prompt">root@hacker:~$</span>
+            <input type="text" id="terminal-input" autocomplete="off" autofocus />
+        </div>
+    </div>
+    <script src="terminal.js"></script>
+</body>
+</html>
